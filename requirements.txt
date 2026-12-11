@@ -1,0 +1,14 @@
+streamlit>=1.50.0
+pandas>=2.2.0
+numpy>=1.26.0
+scikit-learn>=1.5.0
+joblib>=1.4.0
+matplotlib>=3.8.0
+seaborn>=0.13.0
+plotly>=5.22.0
+requests>=2.32.0
+pyserial>=3.5
+pillow>=10.3.0
+paho-mqtt>=2.1.0
+python-telegram-bot>=21.0
+pytest>=8.0.0
