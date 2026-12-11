@@ -1,0 +1,30 @@
+{
+  "input_csv": "data/raw_sensor_log.csv",
+  "output_csv": "data/poultry_dataset_clean.csv",
+  "raw_rows": 2,
+  "clean_rows": 171,
+  "dropped_invalid_sensor": 0,
+  "dropped_unlabeled": 0,
+  "duplicates_removed": 1,
+  "rule_labeled_rows": 2,
+  "class_distribution": {
+    "NORMAL": 80,
+    "KRITIS": 70,
+    "WASPADA": 21
+  },
+  "num_classes": 3,
+  "meets_min_rows_150": true,
+  "meets_min_classes_3": true,
+  "ready_for_stage3_training": true,
+  "features": [
+    "temp_c",
+    "humidity_pct",
+    "mq_filtered",
+    "light_raw",
+    "ir_level",
+    "thi"
+  ],
+  "warnings": [
+    "Terjadi class imbalance cukup tinggi (min=21, max=80)."
+  ]
+}
