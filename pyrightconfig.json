@@ -1,0 +1,10 @@
+{
+  "include": [
+    "poultry_ai",
+    "tests"
+  ],
+  "extraPaths": [
+    "."
+  ],
+  "typeCheckingMode": "basic"
+}
